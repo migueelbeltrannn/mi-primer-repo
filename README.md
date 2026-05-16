@@ -2,15 +2,15 @@
 
 Un repositorio de prueba para aprender el flujo de trabajo con Git y GitHub.
 
-## Que es esto?
+## ¿Qué es esto?
 
-Este proyecto sirve para practicar como:
+Este proyecto sirve para practicar cómo:
 
 - Crear ramas
 - Hacer commits
 - Abrir Pull Requests
 
-## Como empezar
+## ¿Cómo empezar?
 
 1. Clona el repositorio
 2. Crea una rama nueva
